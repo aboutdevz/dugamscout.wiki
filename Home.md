@@ -28,4 +28,4 @@ http://localhost/dugamscout/public/Admin/Ubah/1
 ```
 
 ### selanjutnya kita akan melihat bagaimana membuat Model
-
+[Model](https://github.com/aboutdevz/dugamscout/wiki/Membuat-Model)
